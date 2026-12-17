@@ -25,12 +25,14 @@ public class AppForLoad2
     	//System.out.println(factory.isClosed());
     	Session session=factory.openSession();
     	
-    	Employee emp1 = session.load(Employee.class, 55);
+    	Employee emp1 = session.load(Employee.class, 5);
     	System.out.println("Hiii");
     	System.out.println(emp1.getEmpId());
     	System.out.println("Byeee");
     	System.out.println(emp1.getEname());
-    
+    	
+    	Employee emp2 = session.load(Employee.class, 5);
+    	System.out.println(emp2.getEname());
     	
     	session.close();
 

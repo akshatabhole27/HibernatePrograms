@@ -25,7 +25,7 @@ public class AppForGet
     	//System.out.println(factory.isClosed());
     	Session session=factory.openSession();
     	
-    	Employee emp1 = session.get(Employee.class, 5);
+    		Employee emp1 = session.get(Employee.class, 5);
     	System.out.println(emp1);
     	
     	System.out.println("Hiiii!!");
